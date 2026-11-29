@@ -1,7 +1,8 @@
 # Changelog
 
-## 0.4.3 (community preview)
+## 0.4.3
 
+- Promoted to the first regular release on 29 November 2026 with the existing v0.4.3 package. Hardware-tested on the KY-EST20KH.
 - Log each failed read attempt at DEBUG with the attempt number, error, register and phase. Enable debugging for `custom_components.koyoe_local` to collect these details during a field test.
 - Log when communication returns after an outage, including when the first successful cycle required a retry.
 - Use the original Koyoe logo in the README and Home Assistant, with its blue shield as the integration icon.

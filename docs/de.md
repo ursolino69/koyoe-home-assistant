@@ -1,6 +1,6 @@
 # Koyoe for AUX-2 in Home Assistant
 
-Die Community-Vorabversion liest PV-Erzeugung, Batteriewerte und Daten des Wechselrichters lokal aus. Der Hardwaretest erfolgte an einem **KY-EST20KH** mit **Connect AUX-2**, **Waveshare USB TO RS485 (B)** und **Modbus-Adresse 247**. Für KY-EST06KH, KY-EST08KH, KY-EST10KH, KY-EST12KH, KY-EST15KH und KY-EST17KH steht der Hardwaretest noch aus.
+Die Community-Integration liest PV-Erzeugung, Batteriewerte und Daten des Wechselrichters lokal aus. **v0.4.3** ist die erste reguläre Version. Der Hardwaretest erfolgte an einem **KY-EST20KH** mit **Connect AUX-2**, **Waveshare USB TO RS485 (B)** und **Modbus-Adresse 247**. Für KY-EST06KH, KY-EST08KH, KY-EST10KH, KY-EST12KH, KY-EST15KH und KY-EST17KH steht der Hardwaretest noch aus.
 
 ## Hardware vorbereiten
 
@@ -13,7 +13,7 @@ Stecke den Waveshare **(B)** direkt in den USB-A-Anschluss des AUX-2 und binde d
 Voraussetzung ist Home Assistant **2026.11 oder neuer**.
 
 1. Öffne **Einstellungen → Marketplace → Per Link hinzufügen** (**Add from link**) und gib `https://github.com/ursolino69/koyoe-home-assistant` ein. Verbinde dein GitHub-Konto, wenn du dazu aufgefordert wirst, und wähle bei Bedarf den Typ **Integration**.
-2. Öffne **Koyoe for AUX-2** und wähle **v0.4.3**, wenn sie angeboten wird. Die Version ist als Vorabversion veröffentlicht. Öffne zum Aktivieren von Vorabversionen unter **Einstellungen → Geräte & Dienste → Marketplace** das Gerät des Repositorys. Aktiviere die Entität **Vorabversion** (**Pre-release**) und schalte sie ein. Fehlen Gerät oder Version bei der Erstinstallation, verwende das ZIP. [Marketplace-Anleitung](https://www.home-assistant.io/integrations/marketplace/)
+2. Öffne **Koyoe for AUX-2** und wähle **Installieren**. Prüfe im Installationsdialog, ob **v0.4.3** oder eine neuere reguläre Version angezeigt wird. Alternativ kannst du das ZIP unten verwenden. [Marketplace-Anleitung](https://www.home-assistant.io/integrations/marketplace/)
 
 Starte Home Assistant nach einem Update über den Marketplace neu.
 

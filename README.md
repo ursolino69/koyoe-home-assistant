@@ -4,7 +4,7 @@
 
 Read PV production, battery status and inverter measurements from a **Koyoe KY-EST20KH** over a local RS-485 connection. Set up the integration in the Home Assistant UI without YAML or a vendor cloud account.
 
-**Status:** Community preview by Smartdomo. Hardware-tested on one **KY-EST20KH** using **Home Assistant Connect AUX-2** and **Waveshare USB TO RS485 (B)** at **Modbus address 247**. Confirm the PARA terminal assignment for your hardware revision before wiring. [Hardware guide](docs/hardware.md)
+**Status:** Community integration by Smartdomo. **v0.4.3** is the first regular release. Hardware-tested on one **KY-EST20KH** using **Home Assistant Connect AUX-2** and **Waveshare USB TO RS485 (B)** at **Modbus address 247**. Confirm the PARA terminal assignment for your hardware revision before wiring. [Hardware guide](docs/hardware.md)
 
 **Other KY-ESTxxKH models awaiting hardware verification:** KY-EST06KH, KY-EST08KH, KY-EST10KH, KY-EST12KH, KY-EST15KH and KY-EST17KH.
 
@@ -26,7 +26,7 @@ Use Home Assistant **2026.11 or later**. Connect the inverter and add the AUX-2 
 ### Marketplace
 
 1. In Home Assistant, open **Settings → Marketplace → Add from link**. Enter `https://github.com/ursolino69/koyoe-home-assistant`. Connect your GitHub account when prompted and select **Integration** if the Marketplace asks for a type.
-2. Open **Koyoe for AUX-2** and select **v0.4.3** if offered. It is a GitHub pre-release. To enable pre-releases, open the repository's device under **Settings → Devices & services → Marketplace**, enable its **Pre-release** entity and turn on the switch. If that device or version is unavailable on your first install, use the ZIP below. [Marketplace documentation](https://www.home-assistant.io/integrations/marketplace/)
+2. Open **Koyoe for AUX-2** and select **Install**. Check that the install dialog shows **v0.4.3** or a newer regular release. You can also install manually from the ZIP below. [Marketplace documentation](https://www.home-assistant.io/integrations/marketplace/)
 
 After a Marketplace update, restart Home Assistant to apply it.
 
@@ -37,7 +37,7 @@ Download the ZIP and unpack it. Copy the complete `custom_components/koyoe_local
 ### Add the integration
 
 1. Open **Settings → Devices & services → Add integration → Koyoe for AUX-2**. Select the USB adapter entry under the name of your AUX-2. Home Assistant may label it **USB Serial Port** or show a longer identifier containing `USB_Single_Serial`. The setup reads the inverter before saving the entry.
-2. Open the device and check **Datenerfassung** (`ok`), **Letzte erfolgreiche Abfrage** and **Erfolgreiche Abfragen seit Start**. Check that the success counter increases and compare live PV and battery readings with the inverter display or vendor app. Sensor labels in this preview are German. Setup dialogs are available in German and English.
+2. Open the device and check **Datenerfassung** (`ok`), **Letzte erfolgreiche Abfrage** and **Erfolgreiche Abfragen seit Start**. Check that the success counter increases and compare live PV and battery readings with the inverter display or vendor app. Sensor labels are German. Setup dialogs are available in German and English.
 
 When upgrading the Smartdomo test build, back up its integration folder and keep the existing entry. This package keeps the `koyoe_local` domain and existing sensor identifiers. Restart after replacing the files. Before migrating the physical connection to a different HA instance, stop the old reader. Configure the AUX-2 on the destination instance and select its port there.
 
@@ -45,7 +45,7 @@ When upgrading the Smartdomo test build, back up its integration folder and keep
 
 Under **Settings → Dashboards → Energy → Solar production**, use **PV Ertrag gesamt** for production energy (kWh) and **PV Leistung** for production power (W). Use the lifetime counter even if you normally look at the daily reading. Home Assistant calculates production from changes in the counter, starting with the statistics it has collected.
 
-This preview covers solar generation. Grid import, grid export and battery charge/discharge energy are outside the verified scope. Compare the lifetime counter against the inverter before relying on it for energy accounting.
+Energy dashboard verification covers solar generation. Verification of grid import, grid export and battery charge/discharge energy is pending. Compare the lifetime counter against the inverter before relying on it for energy accounting.
 
 ## Troubleshooting
 

@@ -1,6 +1,6 @@
 # KY-EST20KH hardware setup
 
-**Tested path:** Koyoe KY-EST20KH → PARA RS-485 → Waveshare USB TO RS485 (B) → AUX-2 USB-A → local network → Home Assistant ESPHome integration → Koyoe integration. The preview uses **Modbus address 247**, **9600 baud** and **8N1**.
+**Tested path:** Koyoe KY-EST20KH → PARA RS-485 → Waveshare USB TO RS485 (B) → AUX-2 USB-A → local network → Home Assistant ESPHome integration → Koyoe integration. The integration uses **Modbus address 247**, **9600 baud** and **8N1**.
 
 ## Parts and checks before wiring
 
