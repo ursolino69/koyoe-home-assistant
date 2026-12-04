@@ -1,6 +1,9 @@
 {
   "domain": "koyoe_local",
   "name": "Koyoe for AUX-2",
+  "categories": [
+    "energy.solar_batteries"
+  ],
   "codeowners": [
     "@ursolino69"
   ],
@@ -16,5 +19,5 @@
   "requirements": [
     "serialx>=1.15.1"
   ],
-  "version": "0.4.3"
+  "version": "0.4.4"
 }

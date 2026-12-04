@@ -26,13 +26,13 @@ Use Home Assistant **2026.11 or later**. Connect the inverter and add the AUX-2 
 ### Marketplace
 
 1. In Home Assistant, open **Settings → Marketplace → Add from link**. Enter `https://github.com/ursolino69/koyoe-home-assistant`. Connect your GitHub account when prompted and select **Integration** if the Marketplace asks for a type.
-2. Open **Koyoe for AUX-2** and select **Install**. Check that the install dialog shows **v0.4.3** or a newer regular release. You can also install manually from the ZIP below. [Marketplace documentation](https://www.home-assistant.io/integrations/marketplace/)
+2. Open **Koyoe for AUX-2** and select **Install**. Choose the latest regular release. You can also install manually from the ZIP below. [Marketplace documentation](https://www.home-assistant.io/integrations/marketplace/)
 
 After a Marketplace update, restart Home Assistant to apply it.
 
 ### Manual ZIP installation
 
-Download the ZIP and unpack it. Copy the complete `custom_components/koyoe_local` folder into your Home Assistant configuration directory's `custom_components` folder. On HA OS, verify that `/config/custom_components/koyoe_local/manifest.json` exists. Restart Home Assistant. [Download v0.4.3 ZIP](https://github.com/ursolino69/koyoe-home-assistant/releases/download/v0.4.3/koyoe-local-0.4.3.zip)
+Download the ZIP and unpack it. Copy the complete `custom_components/koyoe_local` folder into your Home Assistant configuration directory's `custom_components` folder. On HA OS, verify that `/config/custom_components/koyoe_local/manifest.json` exists. Restart Home Assistant. [Download v0.4.4 ZIP](https://github.com/ursolino69/koyoe-home-assistant/releases/download/v0.4.4/koyoe-local-0.4.4.zip)
 
 ### Add the integration
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.4
+
+- Add the Solar & batteries integration category and size the dark-mode logo to match Home Assistant's image requirements.
+
 ## 0.4.3
 
 - Promoted to the first regular release on 29 November 2026 with the existing v0.4.3 package. Hardware-tested on the KY-EST20KH.

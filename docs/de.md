@@ -13,11 +13,11 @@ Stecke den Waveshare **(B)** direkt in den USB-A-Anschluss des AUX-2 und binde d
 Voraussetzung ist Home Assistant **2026.11 oder neuer**.
 
 1. Öffne **Einstellungen → Marketplace → Per Link hinzufügen** (**Add from link**) und gib `https://github.com/ursolino69/koyoe-home-assistant` ein. Verbinde dein GitHub-Konto, wenn du dazu aufgefordert wirst, und wähle bei Bedarf den Typ **Integration**.
-2. Öffne **Koyoe for AUX-2** und wähle **Installieren**. Prüfe im Installationsdialog, ob **v0.4.3** oder eine neuere reguläre Version angezeigt wird. Alternativ kannst du das ZIP unten verwenden. [Marketplace-Anleitung](https://www.home-assistant.io/integrations/marketplace/)
+2. Öffne **Koyoe for AUX-2** und wähle **Installieren**. Wähle die neueste reguläre Version. Alternativ kannst du das ZIP unten verwenden. [Marketplace-Anleitung](https://www.home-assistant.io/integrations/marketplace/)
 
 Starte Home Assistant nach einem Update über den Marketplace neu.
 
-Für die **manuelle Installation** entpackst du das ZIP und kopierst den vollständigen Ordner `custom_components/koyoe_local` in den Ordner `custom_components` deiner Home-Assistant-Konfiguration. Unter HA OS lautet der vollständige Pfad zur Manifestdatei `/config/custom_components/koyoe_local/manifest.json`. Starte Home Assistant anschließend neu. [v0.4.3 als ZIP herunterladen](https://github.com/ursolino69/koyoe-home-assistant/releases/download/v0.4.3/koyoe-local-0.4.3.zip)
+Für die **manuelle Installation** entpackst du das ZIP und kopierst den vollständigen Ordner `custom_components/koyoe_local` in den Ordner `custom_components` deiner Home-Assistant-Konfiguration. Unter HA OS lautet der vollständige Pfad zur Manifestdatei `/config/custom_components/koyoe_local/manifest.json`. Starte Home Assistant anschließend neu. [v0.4.4 als ZIP herunterladen](https://github.com/ursolino69/koyoe-home-assistant/releases/download/v0.4.4/koyoe-local-0.4.4.zip)
 
 ## Einrichten und Messwerte prüfen
 
